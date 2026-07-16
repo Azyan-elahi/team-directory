@@ -1,0 +1,44 @@
+/* src/components/TeamMember/TeamMember.css */
+.team-member {
+  padding: 10px 0;
+}
+
+.team-member h4 {
+  margin: 0 0 4px 0;
+  font-size: 1.1rem;
+}
+
+.team-member p {
+  margin: 2px 0;
+  font-size: 0.9rem;
+  color: #444;
+}
+
+.admin-badge {
+  display: inline-block;
+  background-color: #fee2e2;
+  color: #991b1b;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  margin: 6px 0;
+}
+
+.skills-list {
+  margin: 8px 0;
+}
+
+.team-member button {
+  background-color: #4f46e5;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.team-member button:hover {
+  background-color: #4338ca;
+}
